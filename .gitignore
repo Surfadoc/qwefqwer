@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# PyInstaller
+*.toc
+*.pkg
+
+# pytest
+.pytest_cache/
+
+# Inno Setup
+installer/Output/
+
+# Models (downloaded at runtime to %APPDATA%, but in case someone caches here)
+models/
+*.bin
+*.pt
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,30 @@
+# MediVoice — runtime dependencies (Windows 11)
+#
+# Pinning to known-good versions for reproducible PyInstaller builds.
+
+# Speech recognition (CTranslate2-backed Whisper, fast on CPU and CUDA)
+faster-whisper==1.0.3
+
+# Audio capture
+sounddevice==0.4.7
+numpy==1.26.4
+webrtcvad-wheels==2.0.14   # voice activity detection (precompiled wheels for Windows)
+
+# Global hotkeys + low-level keyboard send (works inside any focused Win32/UWP textbox)
+keyboard==0.13.5
+
+# System tray and floating toolbar UI
+pystray==0.19.5
+Pillow==10.4.0
+PyQt6==6.7.1
+
+# Clipboard fallback for very long inserts
+pyperclip==1.9.0
+
+# Optional cloud backends — leave installed so user can switch in Settings
+openai==1.40.0
+requests==2.32.3
+
+# Misc utilities
+rapidfuzz==3.9.6           # fuzzy match for medical-term post-correction
+appdirs==1.4.4             # %APPDATA% paths
