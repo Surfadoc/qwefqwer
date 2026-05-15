@@ -1,0 +1,151 @@
+# Seed medical vocabulary for MediVoice biasing & hotwords.
+# One term per line. Lines starting with `#` are ignored.
+# Users can extend this list in Settings -> Vocabulary.
+
+# --- general clinical ---
+afebrile
+anaphylaxis
+asymptomatic
+auscultation
+bilateral
+bradycardia
+contralateral
+cyanosis
+diaphoresis
+dyspnea
+edema
+erythema
+exacerbation
+hemoptysis
+hypertension
+hypotension
+ipsilateral
+jaundice
+lethargy
+malaise
+nausea
+orthopnea
+palpitation
+paresthesia
+pruritus
+syncope
+tachycardia
+tachypnea
+vertigo
+
+# --- exam findings ---
+auscultation
+bruit
+crepitus
+gallop
+hepatomegaly
+lymphadenopathy
+murmur
+organomegaly
+percussion
+rales
+rhonchi
+splenomegaly
+stridor
+wheeze
+
+# --- cardiology ---
+arrhythmia
+atrial fibrillation
+atrial flutter
+bradyarrhythmia
+cardiomyopathy
+coronary
+endocarditis
+infarction
+ischemia
+myocardial
+pericarditis
+regurgitation
+stenosis
+supraventricular
+tachyarrhythmia
+ventricular
+
+# --- pulmonary ---
+asthma
+atelectasis
+bronchitis
+bronchiectasis
+emphysema
+hypoxemia
+pleural
+pneumonia
+pneumothorax
+pulmonary embolism
+sarcoidosis
+
+# --- gastroenterology ---
+cholecystitis
+cirrhosis
+colitis
+diverticulitis
+dyspepsia
+esophagitis
+gastritis
+hepatitis
+pancreatitis
+peritonitis
+
+# --- neurology ---
+aphasia
+ataxia
+cerebrovascular
+encephalopathy
+hemiparesis
+meningitis
+migraine
+neuropathy
+paresthesia
+seizure
+
+# --- endocrine ---
+acromegaly
+adrenal
+diabetes
+euthyroid
+hyperthyroidism
+hypothyroidism
+ketoacidosis
+pheochromocytoma
+thyroid
+
+# --- common medications ---
+acetaminophen
+albuterol
+amiodarone
+amlodipine
+amoxicillin
+apixaban
+atorvastatin
+azithromycin
+ceftriaxone
+clopidogrel
+dabigatran
+furosemide
+gabapentin
+hydrochlorothiazide
+ibuprofen
+levothyroxine
+lisinopril
+losartan
+metformin
+metoprolol
+omeprazole
+pantoprazole
+rivaroxaban
+sertraline
+simvastatin
+warfarin
+
+# --- units / formatting cues ---
+milligrams per deciliter
+millimeters of mercury
+beats per minute
+breaths per minute
+milliequivalents per liter

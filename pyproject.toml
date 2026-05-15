@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medivoice"
+version = "0.1.0"
+description = "Offline-capable medical dictation for Windows 11 — a Dragon Medical One alternative."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MediVoice contributors" }]
+
+dependencies = [
+    "faster-whisper>=1.0.3",
+    "sounddevice>=0.4.7",
+    "numpy>=1.26",
+    "webrtcvad-wheels>=2.0.14",
+    "keyboard>=0.13.5",
+    "pystray>=0.19.5",
+    "Pillow>=10.4",
+    "PyQt6>=6.7",
+    "pyperclip>=1.9",
+    "rapidfuzz>=3.9",
+    "appdirs>=1.4.4",
+]
+
+[project.optional-dependencies]
+cloud = ["openai>=1.40", "requests>=2.32"]
+dev = ["pyinstaller>=6.10", "ruff>=0.5", "pytest>=8.3"]
+
+[project.scripts]
+medivoice = "medivoice.main:main"
+
+[tool.setuptools.packages.find]
+include = ["medivoice*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
